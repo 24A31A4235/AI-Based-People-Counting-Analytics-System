@@ -1,8 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 streamlit
 streamlit-webrtc
 ultralytics
 opencv-python-headless
 numpy
 scipy
-torch
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu
 av
